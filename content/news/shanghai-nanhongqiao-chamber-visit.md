@@ -95,7 +95,7 @@ The core area of the Hongqiao International Central Business District, where the
 
 ## Shanghai Inner Mongolia Chamber of Commerce: Inner Mongolia and Australia Join Hands to Build a Health Bridge
 
-Fang Mingxian, Executive President of the Shanghai Inner Mongolia Chamber of Commerce, met in Shanghai with Sunny Sun, Executive President of the Oceania Business Council and founding President of the Australia Inner Mongolia General Chamber of Commerce. The two sides held in-depth exchanges on topics including China–Australia cooperation in the medical and health and wellness industries and the sharing of resources.
+Fang Mingxian, Executive President of the Shanghai Inner Mongolia Chamber of Commerce, met in Shanghai with Sunny Sun, Executive President of the Oceania Business Council and founding President of the Australian Inner Mongolia Business Commerce Association. The two sides held in-depth exchanges on topics including China–Australia cooperation in the medical and health and wellness industries and the sharing of resources.
 
 The two sides agreed to establish a regular exchange mechanism and, in future, to draw on platforms such as the Australia–China Health Industry Expo to connect Inner Mongolia's health and wellness resources with international markets and deepen practical cooperation in fields such as medical care and health and wellness.
 
